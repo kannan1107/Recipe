@@ -1,0 +1,7 @@
+echo "# Recipe" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/kannan1107/Recipe.git
+git push -u origin main
